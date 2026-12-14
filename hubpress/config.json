@@ -1,24 +1,24 @@
 {
   "meta": {
     "username": "willcrisis",
-    "repositoryName": "www.willcrisis.com",
+    "repositoryName": "willcrisis.github.io",
     "branch": "gh-pages",
-    "cname": "www.willcrisis.com"
+    "cname": "willcrisis.github.io"
   },
   "theme": {
     "name": "casper"
   },
   "urls": {
-    "site": "http://www.willcrisis.com",
-    "hubpress": "http://www.willcrisis.com",
-    "theme": "//www.willcrisis.com/themes/casper",
-    "images": "http://www.willcrisis.com/images"
+    "site": "http://willcrisis.github.io",
+    "hubpress": "http://willcrisis.github.io",
+    "theme": "//willcrisis.github.io/themes/casper",
+    "images": "http://willcrisis.github.io/images"
   },
   "site": {
     "title": "Relatos de um Desenvolvedor Aventureiro",
     "description": "Um blog por Willian Krause",
     "logo": "",
-    "cover": "http://www.willcrisis.com/images/cover/chessboard.jpg",
+    "cover": "http://willcrisis.github.io/images/cover/chessboard.jpg",
     "delay": "",
     "postsPerPage": "",
     "googleAnalytics": "UA-58331805-2",

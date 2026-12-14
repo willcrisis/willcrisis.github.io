@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Relatos de um Desenvolvedor Aventureiro]]></title><description><![CDATA[Um blog por Willian Krause]]></description><link>http://www.willcrisis.com</link><image><url>http://www.willcrisis.com/images/cover/chessboard.jpg</url><title>Relatos de um Desenvolvedor Aventureiro</title><link>http://www.willcrisis.com</link></image><generator>RSS for Node</generator><lastBuildDate>Fri, 26 May 2017 12:38:04 GMT</lastBuildDate><atom:link href="http://www.willcrisis.com/rss/" rel="self" type="application/rss+xml"/><ttl>60</ttl><item><title><![CDATA[Criando um projeto Grails 3 com Angular 2]]></title><description><![CDATA[<div id="preamble">
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Relatos de um Desenvolvedor Aventureiro]]></title><description><![CDATA[Um blog por Willian Krause]]></description><link>http://willcrisis.github.io</link><image><url>http://willcrisis.github.io/images/cover/chessboard.jpg</url><title>Relatos de um Desenvolvedor Aventureiro</title><link>http://willcrisis.github.io</link></image><generator>RSS for Node</generator><lastBuildDate>Fri, 26 May 2017 12:38:04 GMT</lastBuildDate><atom:link href="http://willcrisis.github.io/rss/" rel="self" type="application/rss+xml"/><ttl>60</ttl><item><title><![CDATA[Criando um projeto Grails 3 com Angular 2]]></title><description><![CDATA[<div id="preamble">
 <div class="sectionbody">
 <div class="paragraph">
 <p>Desde que comecei a estudar frameworks de Frontend, uma coisa que me incomodou era a necessidade de se precisar de um servidor para o Frontend e outro para o Backend. Em aplicações muito grandes, onde os dois projetos são totalmente separados, é algo que até dá pra entender, mas em projetos menores, é um custo a mais que acaba sendo desnecessário, pois poderíamos aproveitar o servidor onde vamos publicar nosso projeto Backend para servir também o front sem nenhuma configuração adicional.</p>
@@ -213,7 +213,7 @@ grails.resources.pattern: /**
 <p>Aqui tem o código-fonte do projeto hospedado no GitHub: <a href="https://github.com/willcrisis/grails3-angular2" class="bare">https://github.com/willcrisis/grails3-angular2</a></p>
 </div>
 </div>
-</div>]]></description><link>http://www.willcrisis.com/2017/03/13/Criando-um-projeto-Grails-3-com-Angular-2.html</link><guid isPermaLink="true">http://www.willcrisis.com/2017/03/13/Criando-um-projeto-Grails-3-com-Angular-2.html</guid><category><![CDATA[Grails]]></category><category><![CDATA[ Angular]]></category><category><![CDATA[ Angular 2]]></category><category><![CDATA[ Grails 3]]></category><category><![CDATA[ Frontend]]></category><category><![CDATA[ Backend]]></category><category><![CDATA[ API]]></category><category><![CDATA[ REST]]></category><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Mon, 13 Mar 2017 00:00:00 GMT</pubDate></item><item><title><![CDATA[Módulos para Angular JS]]></title><description><![CDATA[<div id="preamble">
+</div>]]></description><link>http://willcrisis.github.io/2017/03/13/Criando-um-projeto-Grails-3-com-Angular-2.html</link><guid isPermaLink="true">http://willcrisis.github.io/2017/03/13/Criando-um-projeto-Grails-3-com-Angular-2.html</guid><category><![CDATA[Grails]]></category><category><![CDATA[ Angular]]></category><category><![CDATA[ Angular 2]]></category><category><![CDATA[ Grails 3]]></category><category><![CDATA[ Frontend]]></category><category><![CDATA[ Backend]]></category><category><![CDATA[ API]]></category><category><![CDATA[ REST]]></category><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Mon, 13 Mar 2017 00:00:00 GMT</pubDate></item><item><title><![CDATA[Módulos para Angular JS]]></title><description><![CDATA[<div id="preamble">
 <div class="sectionbody">
 <div class="paragraph">
 <p>Nossa&#8230;&#8203; Quanto tempo desde a última vez que apareci por aqui!</p>
@@ -247,9 +247,9 @@ grails.resources.pattern: /**
 </div>
 </div>
 </div>
-</div>]]></description><link>http://www.willcrisis.com/2016/06/10/Modulos-para-Angular-JS.html</link><guid isPermaLink="true">http://www.willcrisis.com/2016/06/10/Modulos-para-Angular-JS.html</guid><category><![CDATA[AngularJS]]></category><category><![CDATA[ Plugins]]></category><category><![CDATA[ OpenSource]]></category><category><![CDATA[ GitHub]]></category><category><![CDATA[ Módulos]]></category><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Fri, 10 Jun 2016 00:00:00 GMT</pubDate></item><item><title><![CDATA[De casa nova]]></title><description><![CDATA[<div class="paragraph">
+</div>]]></description><link>http://willcrisis.github.io/2016/06/10/Modulos-para-Angular-JS.html</link><guid isPermaLink="true">http://willcrisis.github.io/2016/06/10/Modulos-para-Angular-JS.html</guid><category><![CDATA[AngularJS]]></category><category><![CDATA[ Plugins]]></category><category><![CDATA[ OpenSource]]></category><category><![CDATA[ GitHub]]></category><category><![CDATA[ Módulos]]></category><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Fri, 10 Jun 2016 00:00:00 GMT</pubDate></item><item><title><![CDATA[De casa nova]]></title><description><![CDATA[<div class="paragraph">
 <p>O Willcrisis.com está de casa nova!!! Agora hospedado no Github Pages usando o magnífico <a href="http://hubpress.io">Hubpress</a>.</p>
-</div>]]></description><link>http://www.willcrisis.com/2015/11/11/De-casa-nova.html</link><guid isPermaLink="true">http://www.willcrisis.com/2015/11/11/De-casa-nova.html</guid><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Wed, 11 Nov 2015 00:00:00 GMT</pubDate></item><item><title><![CDATA[Hubpress: Usando o Travis-CI para gerar feed RSS]]></title><description><![CDATA[<div class="paragraph">
+</div>]]></description><link>http://willcrisis.github.io/2015/11/11/De-casa-nova.html</link><guid isPermaLink="true">http://willcrisis.github.io/2015/11/11/De-casa-nova.html</guid><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Wed, 11 Nov 2015 00:00:00 GMT</pubDate></item><item><title><![CDATA[Hubpress: Usando o Travis-CI para gerar feed RSS]]></title><description><![CDATA[<div class="paragraph">
 <p>Assim que descobri a existência do <a href="http://hubpress.io">Hubpress</a>, tive vontade imediata de migrar todo o conteúdo do meu site para ele, na intenção de centralizar minhas experiências todas no GitHub. Porém, logo de cara, percebi um grande problema: ele não gera o feed RSS dos artigos nativamente.</p>
 </div>
 <div class="paragraph">
@@ -384,7 +384,7 @@ env:
 </div>
 <div class="paragraph">
 <p>Após seguir todos os passos, basta adicionar um novo post na área administrativa do seu blog e ver a mágica acontecendo no Travis!</p>
-</div>]]></description><link>http://www.willcrisis.com/2015/10/23/Hubpress-Usando-o-Travis-CI-para-gerar-feed-RSS.html</link><guid isPermaLink="true">http://www.willcrisis.com/2015/10/23/Hubpress-Usando-o-Travis-CI-para-gerar-feed-RSS.html</guid><category><![CDATA[hubpress]]></category><category><![CDATA[ desenvolvimento]]></category><category><![CDATA[ github]]></category><category><![CDATA[ travis-ci]]></category><category><![CDATA[ travis]]></category><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Fri, 23 Oct 2015 00:00:00 GMT</pubDate></item><item><title><![CDATA[Movendo um repositório do BitBucket para o GitHub (ou vice-versa)]]></title><description><![CDATA[<div class="paragraph">
+</div>]]></description><link>http://willcrisis.github.io/2015/10/23/Hubpress-Usando-o-Travis-CI-para-gerar-feed-RSS.html</link><guid isPermaLink="true">http://willcrisis.github.io/2015/10/23/Hubpress-Usando-o-Travis-CI-para-gerar-feed-RSS.html</guid><category><![CDATA[hubpress]]></category><category><![CDATA[ desenvolvimento]]></category><category><![CDATA[ github]]></category><category><![CDATA[ travis-ci]]></category><category><![CDATA[ travis]]></category><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Fri, 23 Oct 2015 00:00:00 GMT</pubDate></item><item><title><![CDATA[Movendo um repositório do BitBucket para o GitHub (ou vice-versa)]]></title><description><![CDATA[<div class="paragraph">
 <p>Utilizo o <a href="http://bitbucket.org">BitBucket</a> há algum tempo por causa da possibilidade de criar repositórios privados grátis sem muita complicação, e também por ele ter integração com o <a href="http://codeship.com">Codeship</a> (ainda pretendo escrever um post sobre ele). Mas decidi abrir alguns dos meus projetos particulares após começar a participar da comunidade um pouco mais ativamente. Por isso, optei por mover esses projetos abertos para o <a href="http://github.com">GitHub</a> devido à maior popularidade deste para projetos opensource. Pensei que teria dificuldade, que seria muito complicado transferir todo o histórico de commits e etc, mas é uma tarefa muito mais simples do que parece.</p>
 </div>
 <div class="paragraph">
@@ -392,7 +392,7 @@ env:
 </div>
 <div class="imageblock">
 <div class="content">
-<img src="http://www.willcrisis.com/images/github-create-repo.jpg" alt="Criando repositório no GitHub">
+<img src="http://willcrisis.github.io/images/github-create-repo.jpg" alt="Criando repositório no GitHub">
 </div>
 </div>
 <div class="paragraph">
@@ -424,7 +424,7 @@ $ git push origin master</pre>
 </div>
 <div class="paragraph">
 <p>Se tiver interesse, confere lá o meu perfil no <a href="https://github.com/willcrisis">GitHub</a> e no <a href="https://bitbucket.org/willcrisis/">BitBucket</a> pra ver alguns projetos que eu desenvolvi! Sinta-se a vontade para fazer forks! Se ver alguma coisa que possa melhorar, manda um pull request!</p>
-</div>]]></description><link>http://www.willcrisis.com/2015/10/21/Movendo-um-repositorio-do-Bit-Bucket-para-o-Git-Hub-ou-vice-versa.html</link><guid isPermaLink="true">http://www.willcrisis.com/2015/10/21/Movendo-um-repositorio-do-Bit-Bucket-para-o-Git-Hub-ou-vice-versa.html</guid><category><![CDATA[desenvolvimento]]></category><category><![CDATA[ git]]></category><category><![CDATA[ github]]></category><category><![CDATA[ bitbucket]]></category><category><![CDATA[ opensource]]></category><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Wed, 21 Oct 2015 00:00:00 GMT</pubDate></item><item><title><![CDATA[Grails: Sobrescrevendo o UserDetailsService do Spring Security em um plugin]]></title><description><![CDATA[<div class="paragraph">
+</div>]]></description><link>http://willcrisis.github.io/2015/10/21/Movendo-um-repositorio-do-Bit-Bucket-para-o-Git-Hub-ou-vice-versa.html</link><guid isPermaLink="true">http://willcrisis.github.io/2015/10/21/Movendo-um-repositorio-do-Bit-Bucket-para-o-Git-Hub-ou-vice-versa.html</guid><category><![CDATA[desenvolvimento]]></category><category><![CDATA[ git]]></category><category><![CDATA[ github]]></category><category><![CDATA[ bitbucket]]></category><category><![CDATA[ opensource]]></category><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Wed, 21 Oct 2015 00:00:00 GMT</pubDate></item><item><title><![CDATA[Grails: Sobrescrevendo o UserDetailsService do Spring Security em um plugin]]></title><description><![CDATA[<div class="paragraph">
 <p>Recentemente comecei a implementar alguns plugins para encapsular as lógicas comuns entre as aplicações que desenvolvo usando Grails. Uma dessas lógicas é a de segurança, onde eu adiciono alguns campos às classes do Spring Security e mais alguns recursos de cadastro (envio de e-mails ao usuário cadastrado, recurso de "esqueci minha senha", etc). Decidi escrever então um plugin que teria o SpringSecurityCore como dependência, e dentro dele eu definiria toda a minha lógica para ser reaproveitada em outros projetos.</p>
 </div>
 <div class="paragraph">
@@ -443,7 +443,7 @@ $ git push origin master</pre>
 </div>
 <div class="paragraph">
 <p>Claro que se eu tivesse lido a <a href="http://grails.github.io/grails-doc/latest/guide/plugins.html">documentação</a> da forma adequada, teria visto isso escrito lá. Mas não teria tido a oportunidade de ser respondido pelo próprio Burt (que, a propósito, fez um fork e um <a href="https://github.com/willcrisis/themerize/pull/1">pull request</a> em um outro projeto meu!!).</p>
-</div>]]></description><link>http://www.willcrisis.com/2015/10/16/Grails-Sobrescrevendo-o-User-Details-Service-do-Spring-Security-em-um-plugin.html</link><guid isPermaLink="true">http://www.willcrisis.com/2015/10/16/Grails-Sobrescrevendo-o-User-Details-Service-do-Spring-Security-em-um-plugin.html</guid><category><![CDATA[grails]]></category><category><![CDATA[ desenvolvimento]]></category><category><![CDATA[ banco de código]]></category><category><![CDATA[ spring security]]></category><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Fri, 16 Oct 2015 00:00:00 GMT</pubDate></item><item><title><![CDATA[Grails: Internacionalização em banco de dados e arquivos]]></title><description><![CDATA[<div class="paragraph">
+</div>]]></description><link>http://willcrisis.github.io/2015/10/16/Grails-Sobrescrevendo-o-User-Details-Service-do-Spring-Security-em-um-plugin.html</link><guid isPermaLink="true">http://willcrisis.github.io/2015/10/16/Grails-Sobrescrevendo-o-User-Details-Service-do-Spring-Security-em-um-plugin.html</guid><category><![CDATA[grails]]></category><category><![CDATA[ desenvolvimento]]></category><category><![CDATA[ banco de código]]></category><category><![CDATA[ spring security]]></category><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Fri, 16 Oct 2015 00:00:00 GMT</pubDate></item><item><title><![CDATA[Grails: Internacionalização em banco de dados e arquivos]]></title><description><![CDATA[<div class="paragraph">
 <p>Fala, pessoal!</p>
 </div>
 <div class="paragraph">
@@ -543,7 +543,7 @@ messageBundleMessageSource(org.codehaus.groovy.grails.context.support.PluginAwar
 </div>
 <div class="paragraph">
 <p>Depois de fazer essa configuração, basta fazer o teste. Eu gerei o controlador e páginas para a classe <code>Mensagem</code> usando o comando <code>grails generate-all pacote.Mensagem</code>. Depois é só fazer os testes usando a tag <code>&lt;g:message&gt;</code> nas GSPs e a action <code>message(args)</code> nos controladores, e pronto! Sempre que for preciso sobrescrever um texto no sistema, basta criar um registro na tabela <code>Mensagem</code> e imediatamente a mensagem estará disponível, sem a necessidade de precisar subir uma nova versão da aplicação!// = Your Blog title</p>
-</div>]]></description><link>http://www.willcrisis.com/2015/06/19/Grails-Internacionalizacao-em-banco-de-dados-e-arquivos.html</link><guid isPermaLink="true">http://www.willcrisis.com/2015/06/19/Grails-Internacionalizacao-em-banco-de-dados-e-arquivos.html</guid><category><![CDATA[grails]]></category><category><![CDATA[ desenvolvimento]]></category><category><![CDATA[ banco de código]]></category><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Fri, 19 Jun 2015 00:00:00 GMT</pubDate></item><item><title><![CDATA[Grails: Rodando duas aplicações na mesma instância do Tomcat em subdomínios diferentes]]></title><description><![CDATA[<div class="paragraph">
+</div>]]></description><link>http://willcrisis.github.io/2015/06/19/Grails-Internacionalizacao-em-banco-de-dados-e-arquivos.html</link><guid isPermaLink="true">http://willcrisis.github.io/2015/06/19/Grails-Internacionalizacao-em-banco-de-dados-e-arquivos.html</guid><category><![CDATA[grails]]></category><category><![CDATA[ desenvolvimento]]></category><category><![CDATA[ banco de código]]></category><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Fri, 19 Jun 2015 00:00:00 GMT</pubDate></item><item><title><![CDATA[Grails: Rodando duas aplicações na mesma instância do Tomcat em subdomínios diferentes]]></title><description><![CDATA[<div class="paragraph">
 <p>Recentemente precisei fazer deploy de duas aplicações Grails na mesma instância do Tomcat. Tudo seria simples, se não fosse o fato de que cada aplicação seria acessada pelo seu próprio subdomínio, e que a URL deveria ser algo parecido com <a href="http://aplicacao1.meudominio.com/controller/id" class="bare">http://aplicacao1.meudominio.com/controller/id</a></p>
 </div>
 <div class="paragraph">
@@ -611,7 +611,7 @@ messageBundleMessageSource(org.codehaus.groovy.grails.context.support.PluginAwar
 </div>
 <div class="imageblock">
 <div class="content">
-<img src="http://www.willcrisis.com/images/tomcat-folders.JPG" alt="tomcat folders.JPG">
+<img src="http://willcrisis.github.io/images/tomcat-folders.JPG" alt="tomcat folders.JPG">
 </div>
 </div>
 <div class="paragraph">
@@ -666,7 +666,7 @@ messageBundleMessageSource(org.codehaus.groovy.grails.context.support.PluginAwar
 </div>
 <div class="paragraph">
 <p>Depois é só reiniciar o Apache e o Tomcat e partir pro abraço!!</p>
-</div>]]></description><link>http://www.willcrisis.com/2015/06/10/Grails-Rodando-duas-aplicacoes-na-mesma-instancia-do-Tomcat-em-subdominios-diferentes.html</link><guid isPermaLink="true">http://www.willcrisis.com/2015/06/10/Grails-Rodando-duas-aplicacoes-na-mesma-instancia-do-Tomcat-em-subdominios-diferentes.html</guid><category><![CDATA[desenvolvimento]]></category><category><![CDATA[ infraestrutura]]></category><category><![CDATA[ grails]]></category><category><![CDATA[ banco de código]]></category><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Wed, 10 Jun 2015 00:00:00 GMT</pubDate></item><item><title><![CDATA[Grails: Ordenar uma classe de domínio por mais de um campo]]></title><description><![CDATA[<div class="paragraph">
+</div>]]></description><link>http://willcrisis.github.io/2015/06/10/Grails-Rodando-duas-aplicacoes-na-mesma-instancia-do-Tomcat-em-subdominios-diferentes.html</link><guid isPermaLink="true">http://willcrisis.github.io/2015/06/10/Grails-Rodando-duas-aplicacoes-na-mesma-instancia-do-Tomcat-em-subdominios-diferentes.html</guid><category><![CDATA[desenvolvimento]]></category><category><![CDATA[ infraestrutura]]></category><category><![CDATA[ grails]]></category><category><![CDATA[ banco de código]]></category><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Wed, 10 Jun 2015 00:00:00 GMT</pubDate></item><item><title><![CDATA[Grails: Ordenar uma classe de domínio por mais de um campo]]></title><description><![CDATA[<div class="paragraph">
 <p>Muitas vezes precisamos que os registros de uma classe de domínio venham ordenados por um determinado campo na listagem padrão. Isso é fácil de fazer em Grails! Basta definir o atributo <code>sort</code> dentro da seção <code>mapping</code> da nossa classe.</p>
 </div>
 <div class="listingblock">
@@ -698,7 +698,7 @@ messageBundleMessageSource(org.codehaus.groovy.grails.context.support.PluginAwar
 </div>
 <div class="paragraph">
 <p>Isso é possível pois o método <code>sort</code> definido dentro do bloco <code>mapping</code> recebe uma <code>String</code> ou um <code>Map</code> como parâmetro. Quando recebe um <code>Map</code>, ele é inteligente o suficiente para realizar a ordenação por todos os campos e ordens informados.</p>
-</div>]]></description><link>http://www.willcrisis.com/2015/06/05/Grails-Ordenar-uma-classe-de-dominio-por-mais-de-um-campo.html</link><guid isPermaLink="true">http://www.willcrisis.com/2015/06/05/Grails-Ordenar-uma-classe-de-dominio-por-mais-de-um-campo.html</guid><category><![CDATA[desenvolvimento]]></category><category><![CDATA[ grails]]></category><category><![CDATA[ banco de código]]></category><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Fri, 05 Jun 2015 00:00:00 GMT</pubDate></item><item><title><![CDATA[Grails: Mapear enum para um campo Integer em vez de String]]></title><description><![CDATA[<div class="paragraph">
+</div>]]></description><link>http://willcrisis.github.io/2015/06/05/Grails-Ordenar-uma-classe-de-dominio-por-mais-de-um-campo.html</link><guid isPermaLink="true">http://willcrisis.github.io/2015/06/05/Grails-Ordenar-uma-classe-de-dominio-por-mais-de-um-campo.html</guid><category><![CDATA[desenvolvimento]]></category><category><![CDATA[ grails]]></category><category><![CDATA[ banco de código]]></category><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Fri, 05 Jun 2015 00:00:00 GMT</pubDate></item><item><title><![CDATA[Grails: Mapear enum para um campo Integer em vez de String]]></title><description><![CDATA[<div class="paragraph">
 <p>Quem programa em Grails sabe que há uma certa limitação na hora de mapear enums dentro de uma classe de domínio. O comportamento padrão é que o <code>key</code> do valor será salvo no banco. O Grails também dá a opção de mapear o enum de forma <code>ordinal</code>, o que também é possível no Hibernate.</p>
 </div>
 <div class="paragraph">
@@ -741,7 +741,7 @@ enum NivelEnum {
 </div>
 <div class="imageblock">
 <div class="content">
-<img src="http://www.willcrisis.com/images/defender.gif" alt="defender.gif">
+<img src="http://willcrisis.github.io/images/defender.gif" alt="defender.gif">
 </div>
 </div>
 <div class="paragraph">
@@ -770,7 +770,7 @@ enum NivelEnum {
 </div>
 <div class="paragraph">
 <p>Lembrando que o nome do campo PRECISA ser <code>id</code>. Já o tipo pode ser qualquer tipo conhecido do Hibernate que estenda <code>Serializable</code> (<code>String</code>, <code>Date</code>, <code>char</code>, etc&#8230;&#8203;).</p>
-</div>]]></description><link>http://www.willcrisis.com/2015/05/08/Grails-Mapear-enum-para-um-campo-Integer-em-vez-de-String.html</link><guid isPermaLink="true">http://www.willcrisis.com/2015/05/08/Grails-Mapear-enum-para-um-campo-Integer-em-vez-de-String.html</guid><category><![CDATA[grails]]></category><category><![CDATA[ desenvolvimento]]></category><category><![CDATA[ banco de código]]></category><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Fri, 08 May 2015 00:00:00 GMT</pubDate></item><item><title><![CDATA[Preparando um projeto Cordova para publicação]]></title><description><![CDATA[<div class="paragraph">
+</div>]]></description><link>http://willcrisis.github.io/2015/05/08/Grails-Mapear-enum-para-um-campo-Integer-em-vez-de-String.html</link><guid isPermaLink="true">http://willcrisis.github.io/2015/05/08/Grails-Mapear-enum-para-um-campo-Integer-em-vez-de-String.html</guid><category><![CDATA[grails]]></category><category><![CDATA[ desenvolvimento]]></category><category><![CDATA[ banco de código]]></category><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Fri, 08 May 2015 00:00:00 GMT</pubDate></item><item><title><![CDATA[Preparando um projeto Cordova para publicação]]></title><description><![CDATA[<div class="paragraph">
 <p>Na pasta platforms/android do projeto, executar os seguintes comandos:</p>
 </div>
 <div class="literalblock">
@@ -781,7 +781,7 @@ jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore ../../../keys/n
 jarsigner -verify -verbose -certs AppName-release-unsigned.apk
 zipalign -v 4 AppName-release-unsigned.apk AppName.apk</pre>
 </div>
-</div>]]></description><link>http://www.willcrisis.com/2015/01/23/Preparando-um-projeto-Cordova-para-publicacao.html</link><guid isPermaLink="true">http://www.willcrisis.com/2015/01/23/Preparando-um-projeto-Cordova-para-publicacao.html</guid><category><![CDATA[banco de código]]></category><category><![CDATA[ desenvolvimento]]></category><category><![CDATA[ mobile]]></category><category><![CDATA[ cordova]]></category><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Fri, 23 Jan 2015 00:00:00 GMT</pubDate></item><item><title><![CDATA[DigitalOcean: Hospedagem na nuvem de forma rápida e fácil]]></title><description><![CDATA[<div class="paragraph">
+</div>]]></description><link>http://willcrisis.github.io/2015/01/23/Preparando-um-projeto-Cordova-para-publicacao.html</link><guid isPermaLink="true">http://willcrisis.github.io/2015/01/23/Preparando-um-projeto-Cordova-para-publicacao.html</guid><category><![CDATA[banco de código]]></category><category><![CDATA[ desenvolvimento]]></category><category><![CDATA[ mobile]]></category><category><![CDATA[ cordova]]></category><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Fri, 23 Jan 2015 00:00:00 GMT</pubDate></item><item><title><![CDATA[DigitalOcean: Hospedagem na nuvem de forma rápida e fácil]]></title><description><![CDATA[<div class="paragraph">
 <p>Fala, pessoal! Quanto tempo, hein?</p>
 </div>
 <div class="paragraph">
@@ -825,4 +825,4 @@ zipalign -v 4 AppName-release-unsigned.apk AppName.apk</pre>
 </div>
 <div class="paragraph">
 <p>Se tiverem perguntas, dúvidas, sugestões, não hesitem em comentar!</p>
-</div>]]></description><link>http://www.willcrisis.com/2013/11/13/Digital-Ocean-Hospedagem-na-nuvem-de-forma-rapida-e-facil.html</link><guid isPermaLink="true">http://www.willcrisis.com/2013/11/13/Digital-Ocean-Hospedagem-na-nuvem-de-forma-rapida-e-facil.html</guid><category><![CDATA[infraestrututra]]></category><category><![CDATA[ servidores]]></category><category><![CDATA[ desenvolvimento]]></category><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Wed, 13 Nov 2013 00:00:00 GMT</pubDate></item></channel></rss>
+</div>]]></description><link>http://willcrisis.github.io/2013/11/13/Digital-Ocean-Hospedagem-na-nuvem-de-forma-rapida-e-facil.html</link><guid isPermaLink="true">http://willcrisis.github.io/2013/11/13/Digital-Ocean-Hospedagem-na-nuvem-de-forma-rapida-e-facil.html</guid><category><![CDATA[infraestrututra]]></category><category><![CDATA[ servidores]]></category><category><![CDATA[ desenvolvimento]]></category><dc:creator><![CDATA[Willian Krause]]></dc:creator><pubDate>Wed, 13 Nov 2013 00:00:00 GMT</pubDate></item></channel></rss>
